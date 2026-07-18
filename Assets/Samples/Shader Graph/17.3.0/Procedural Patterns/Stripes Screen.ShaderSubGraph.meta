@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: 198593b5709ebf84ea9b6dd3dd5d5cc1
+ScriptedImporter:
+  fileIDToRecycleName:
+    11400000: MainAsset
+  externalObjects: {}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
+  script: {fileID: 11500000, guid: 60072b568d64c40a485e0fc55012dc9f, type: 3}
