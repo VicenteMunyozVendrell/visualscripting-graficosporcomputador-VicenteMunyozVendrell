@@ -46,8 +46,8 @@ Material:
     - _BoundsMaxY: 0
     - _BoundsMinX: 0
     - _BoundsMinY: 0
-    - _Control_Gradiente_Vertical_01: -0.5
-    - _Control_Gradiente_Vertical_02: 1.29
+    - _Control_Gradiente_Vertical_01: 0
+    - _Control_Gradiente_Vertical_02: 1
     - _Edge_01: 0.36
     - _Edge_02: 0.74
     - _QueueControl: 0

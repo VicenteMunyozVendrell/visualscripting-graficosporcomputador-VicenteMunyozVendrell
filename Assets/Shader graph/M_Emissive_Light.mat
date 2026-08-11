@@ -38,9 +38,11 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _Intensity: 10
+    - _Intensity: 2
     - _QueueControl: 0
     - _QueueOffset: 0
+    - _Size: 1
+    - _Softness: 0
     m_Colors:
     - _Color: {r: 1, g: 0.8611708, b: 0.6415094, a: 1}
   m_BuildTextureStacks: []
